@@ -1,0 +1,41 @@
+.leftPanel {
+  background: var(--background-secondary);  
+  width: 50%;
+  height: 100dvh;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  border-right: 1px solid;
+}
+
+.MainItens {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  
+  margin-top: 10rem;
+  gap: 1.5rem;
+}
+
+.LogoType {
+  width: 60%;
+}
+
+.AppTitle {
+  text-align: center;
+  color: var(--primary);
+  font-weight: 900;
+}
+
+.subTitle {
+  color: #fff;
+}
+
+.subText {
+  color: var(--text-muted);
+}
+
+.line {
+  margin-top: 3rem;
+}

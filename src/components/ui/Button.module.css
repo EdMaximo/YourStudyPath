@@ -1,0 +1,6 @@
+button {
+  background: var(--primary);
+  width: 26.5rem;
+  height: 3.65rem;
+  border-radius: 12px;
+}

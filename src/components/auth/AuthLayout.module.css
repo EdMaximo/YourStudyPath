@@ -1,0 +1,42 @@
+.rightPanel {
+  width: 50%;
+  height: 100dvh;
+  background: var(--background);
+}
+
+.mainDiv {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex-direction: column;
+  gap: 1.37rem;
+  margin-top: 10rem;
+}
+
+.topSubTitle {
+  font-size: 0.75rem;
+  color: var(--primary);
+  font-weight: 400;
+}
+
+.CadTitle {
+  color: #fff;
+  font-size: 2.37rem;
+  font-weight: 500;
+}
+
+.bottomSubTitle {
+  font-size: 0.80rem;
+  color: var(--text-muted);
+}
+
+.inputsDiv {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  gap: 0.60rem;
+}
+
+.inputLabel {
+  color: #fff;
+}
