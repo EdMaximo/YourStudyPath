@@ -11,14 +11,12 @@ import { Button } from '../ui/Button.jsx';
 
 export function AuthLayout() {
   return (
-    <div 
-    className={styles.rightPanel}>
-      <span>Precisa de ajuda?</span>
+    <div className={styles.rightPanel}>
+      <a href='?' className={styles.Help}>Precisa de ajuda?</a>
 
-      <div 
-      className={styles.mainDiv}>
+      <div className={styles.mainDiv}>
 
-        <div>
+        <div className={styles.divTitles}>
           <h3 className={styles.topSubTitle}>CADASTRO DE CONTA
 
           </h3>
@@ -41,7 +39,7 @@ export function AuthLayout() {
 
           <span className={styles.inputLabel}>E-mail</span>
           <Input 
-          placeholder="Nome"
+          placeholder="Nome@gmail.com"
           icon={EnvelopeIcon}
           />
 
@@ -52,10 +50,11 @@ export function AuthLayout() {
 
           <span className={styles.inputLabel}>Confirme a senha</span>
           <InputPassword 
+          
           icon={LockIcon}
           />
 
-          <Button />
+          <Button title="Entrar" />
 
         </div>
       </div>

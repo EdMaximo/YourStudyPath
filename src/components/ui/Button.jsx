@@ -1,12 +1,14 @@
 import styles from './Button.module.css';
 
-export function Button() {
+export function Button({title}) {
+  
   return (
     <button 
     onClick={() => alert("kkk")}
-    className={styles.button}
+    className={styles.Button}
+  
     >
-      Click Me
+    {title}  
     </button>
   )
 }

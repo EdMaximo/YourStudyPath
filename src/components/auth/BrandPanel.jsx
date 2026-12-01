@@ -18,7 +18,7 @@ export function BrandPanel() {
 
       <h1 
       className={styles.AppTitle}>
-        YourStudyPath
+        YOUR<h1 className={styles.AppTitleMiddle}>STUDY</h1>PATH
       </h1>
 
       <h2

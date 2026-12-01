@@ -5,10 +5,10 @@ export function Input( {placeholder, icon: Icon} ) {
   return (
 
     <div className={styles.inputContainer}>
-      {Icon && <Icon size={20} />}
+      {Icon && <Icon size={20} color="var(--primary)"/>}
 
       <input
-        className={styles.Input}
+        className={styles.InputText}
         type="text"
         placeholder={placeholder}
       />

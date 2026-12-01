@@ -1,6 +1,19 @@
-button {
+Button {
   background: var(--primary);
   width: 26.5rem;
   height: 3.65rem;
   border-radius: 12px;
+  border: 2px solid #fff;
+  text-align: center;
+  color: #fff;
+  font-weight: 900;
+  font-size: 1.12rem;
+}
+
+Button:hover {
+  border: 2px solid var(--primary);
+  background: #fff;
+  color: var(--primary);
+  cursor: pointer;
+
 }
