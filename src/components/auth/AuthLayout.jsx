@@ -23,7 +23,7 @@ export function AuthLayout() {
 
           <h1 
           className={styles.CadTitle}>
-            BEM-VINDO
+            BEM-VIO
           </h1>
 
           <span className={styles.bottomSubTitle}>Entre para criar sua guilda</span>
